@@ -1,0 +1,116 @@
+{
+  "phase": 5,
+  "frozen_date": "2026-12-17",
+  "evaluation_script": "phase5_evaluate.py",
+  "evaluation_script_sha256": "feb3146499cb49dfcf8e75eef6314ca0c75cf99c222d74d26d4c2399c0cc5dcb",
+  "feature_availability_sha256": "c9f32f5d71b4aef51874d38076507a22adbe2d80eed9e1e2ffca0c4b69fcfc01",
+  "frozen_source_config_hashes": {
+    "phase3_results/training_config.json": "ada48c4d500965e30c4d95edf21c2af3d19e59a6b2fc17ffbcb89411a779250b",
+    "phase4_results/pso_experiment_config.json": "5c0f990ce4da7262d9e33fb5d7576553b05504912a7e614db3e60200be860b7d",
+    "phase4_results/pso_best_parameters.json": "84a58ae06270511f4a381d493c25a6c2d5f720ce74705a9a606a2fd8781167a2"
+  },
+  "holdout": {
+    "period": "2025-10",
+    "expected_rows": 4853,
+    "use_for": ["one-time evaluation only"],
+    "use_for_tuning_or_early_stopping": false
+  },
+  "evaluation": {
+    "metrics": ["MAE", "RMSE", "R2"],
+    "primary_selection_metric": "October MAE",
+    "near_tie_threshold": "within 1.0 percent of the lowest October MAE",
+    "tie_breakers_in_order": [
+      "lower October RMSE",
+      "lower unseen-lane MAE only when unseen-lane sample count is at least 100",
+      "simpler model in order: historical_lane_median, original_lightgbm, xgboost, pso_lightgbm"
+    ],
+    "all_rows_included": true,
+    "invalid_predictions_are_not_clipped": true
+  },
+  "features": [
+    "distance",
+    "weight",
+    "weight_missing",
+    "weight_invalid",
+    "month",
+    "day_of_week",
+    "week_of_year",
+    "pickup",
+    "delivery",
+    "equipment",
+    "lane"
+  ],
+  "excluded_features": ["load_id", "posted_rate", "pickup_lat", "pickup_lon", "delivery_lat", "delivery_lon", "market_index", "quote_signal"],
+  "preprocessing": {
+    "categorical_strategy": "most_frequent_fallback",
+    "numeric_medians_and_categories_source": "phase3_results/training_config.json",
+    "phase3_phase4_preprocessing_verified_equal": true,
+    "invalid_weight": "replace with missing and preserve weight_invalid flag",
+    "unknown_category": "map to most frequent observed category fitted on Jan-Aug only",
+    "target_aggregates": "none"
+  },
+  "candidates": {
+    "historical_lane_median": {
+      "history_period": "2025-01 through 2025-09",
+      "minimum_lane_observations": 3,
+      "fallback_order": ["equipment median", "global median"]
+    },
+    "original_lightgbm": {
+      "artifact": "phase4_models/original_lightgbm.txt",
+      "artifact_sha256": "ab291929ed30f082793ec23363e5c5a4c1a3e55c70ca65da08b09137e810db73",
+      "training_period": "2025-01 through 2025-08",
+      "round_selection": "112 rounds selected on Jan-May fit / June early stopping",
+      "parameters": {
+        "objective": "regression",
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "max_depth": -1,
+        "n_estimators": 112,
+        "min_child_samples": 30,
+        "reg_lambda": 0.0,
+        "random_state": 42
+      }
+    },
+    "xgboost": {
+      "artifact": "phase3_models/xgboost_september.json",
+      "artifact_sha256": "7c27fd74ccb03d469cada479167e93393f42dc3cf5d8ea74f9812d49e6fe0592",
+      "training_period": "2025-01 through 2025-08",
+      "best_iteration_zero_based": 119,
+      "prediction_rounds": 120,
+      "parameters": {
+        "objective": "reg:squarederror",
+        "tree_method": "hist",
+        "learning_rate": 0.05,
+        "max_depth": 6,
+        "n_estimators": 1500,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "random_state": 42,
+        "eval_metric": "mae",
+        "early_stopping_rounds": 100,
+        "enable_categorical": true
+      }
+    },
+    "pso_lightgbm": {
+      "artifact": "phase4_models/pso_lightgbm.txt",
+      "artifact_sha256": "56cae07ccf8d39acf269173e5b0d20f6085dc11ab4fb28f56517a782fb670b92",
+      "training_period": "2025-01 through 2025-08",
+      "round_selection": "143 fixed rounds selected on Jan-May fit / June early stopping",
+      "parameters": {
+        "objective": "regression",
+        "learning_rate": 0.0482,
+        "num_leaves": 16,
+        "max_depth": 4,
+        "n_estimators": 143,
+        "min_child_samples": 36,
+        "reg_lambda": 6.684,
+        "random_state": 42
+      }
+    }
+  },
+  "prior_development_reference": {
+    "september_comparison": "phase4_results/pso_model_comparison.csv",
+    "not_an_october_result": true
+  },
+  "no_retraining_or_configuration_changes_after_october_access": true
+}

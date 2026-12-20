@@ -1,0 +1,22 @@
+feature,train-test.csv,validation.csv,december-chart-inputs.csv,used_by_frozen_models,notes
+load_id,yes,yes,no,no,identifier only; excluded from predictors
+pickup,yes,yes,yes,yes,raw categorical feature
+delivery,yes,yes,yes,yes,raw categorical feature
+distance,yes,yes,yes,yes,numeric feature
+equipment,yes,yes,yes,yes,categorical feature
+weight,yes,yes,yes,yes,cleaned numeric feature
+weight_missing,derived,derived,derived,yes,flag from weight
+weight_invalid,derived,derived,derived,yes,flag for non-positive weight
+date,yes,yes,yes,yes,used to derive time features
+month,derived,derived,derived,yes,derived from date
+day_of_week,derived,derived,derived,yes,derived from date
+week_of_year,derived,derived,derived,yes,derived from date
+lane,derived,derived,derived,yes,pickup plus delivery
+pickup_lat,yes,yes,no,no,not required by frozen models
+pickup_lon,yes,yes,no,no,not required by frozen models
+delivery_lat,yes,yes,no,no,not required by frozen models
+delivery_lon,yes,yes,no,no,not required by frozen models
+market_index,yes,yes,no,no,excluded due unavailable December value and source/timing uncertainty
+quote_signal,yes,yes,no,no,excluded due unavailable December value and source/timing uncertainty
+posted_rate,yes,no,no,no,target only
+predicted_rate,no,no,yes,no,December output column; blank source placeholder

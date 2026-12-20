@@ -1,0 +1,61 @@
+model,load_id,lane,equipment,distance,actual_rate,predicted_rate,absolute_error
+historical_lane_median,TR-040097,Baltimore -> Oklahoma City,Reefer,1760.3,20132.37,3646.825,16485.545
+historical_lane_median,TR-040172,Montgomery -> Fresno,Dry Van,2283.4,20361.89,4688.65,15673.24
+historical_lane_median,TR-040323,Montgomery -> El Paso,Dry Van,1639.9,14949.25,3304.34,11644.91
+historical_lane_median,TR-042882,San Antonio -> Detroit,Dry Van,1460.5,13503.63,2956.04,10547.59
+historical_lane_median,TR-042150,Grand Rapids -> Lubbock,Dry Van,1415.5,13026.22,2941.79,10084.43
+historical_lane_median,TR-039363,Tulsa -> Bakersfield,Dry Van,1477.7,11684.7,2923.37,8761.330000000002
+historical_lane_median,TR-042736,Jacksonville -> Tucson,Dry Van,1943.0,12797.54,4119.525,8678.015000000001
+historical_lane_median,TR-040159,San Francisco -> Shreveport,Dry Van,1950.8,12240.81,3999.38,8241.43
+historical_lane_median,TR-038772,Houston -> New York,Reefer,1543.2,11377.49,3184.315,8193.175
+historical_lane_median,TR-042646,Boston -> Phoenix,Dry Van,3183.8,13420.59,5987.219999999999,7433.370000000001
+historical_lane_median,TR-039368,Baton Rouge -> Grand Rapids,Dry Van,1103.7,9250.6,2322.3,6928.3
+historical_lane_median,TR-042992,Houston -> Hartford,Dry Van,1667.1,10119.16,3207.1049999999996,6912.055
+historical_lane_median,TR-039480,Syracuse -> Indianapolis,Reefer,829.7,8354.94,1726.66,6628.280000000001
+historical_lane_median,TR-039460,Phoenix -> Lexington,Dry Van,2217.9,10528.39,4089.82,6438.57
+historical_lane_median,TR-040080,Tucson -> Columbia,Flatbed,2046.7,9993.31,4178.54,5814.7699999999995
+historical_lane_median,TR-043102,Fort Wayne -> Albany,Reefer,874.4,7443.31,1766.095,5677.215
+historical_lane_median,TR-039439,Tucson -> Houston,Dry Van,1292.0,7773.89,2782.085,4991.805
+historical_lane_median,TR-042453,Fort Wayne -> Hartford,Dry Van,840.2,5949.01,1690.99,4258.02
+historical_lane_median,TR-042438,Toledo -> Austin,Dry Van,1445.9,7197.15,3141.54,4055.6099999999997
+historical_lane_median,TR-039912,San Francisco -> Providence,Dry Van,3377.2,5969.57,1953.3899999999999,4016.18
+lightgbm,TR-040097,Baltimore -> Oklahoma City,Reefer,1760.3,20132.37,3871.7001139420286,16260.66988605797
+lightgbm,TR-040172,Montgomery -> Fresno,Dry Van,2283.4,20361.89,4505.262055845308,15856.62794415469
+lightgbm,TR-040323,Montgomery -> El Paso,Dry Van,1639.9,14949.25,3227.530039736388,11721.719960263612
+lightgbm,TR-042882,San Antonio -> Detroit,Dry Van,1460.5,13503.63,2948.1300385469162,10555.499961453083
+lightgbm,TR-042150,Grand Rapids -> Lubbock,Dry Van,1415.5,13026.22,3085.7149163208496,9940.505083679149
+lightgbm,TR-042736,Jacksonville -> Tucson,Dry Van,1943.0,12797.54,3674.969819407722,9122.57018059228
+lightgbm,TR-039363,Tulsa -> Bakersfield,Dry Van,1477.7,11684.7,2873.1690993378315,8811.530900662168
+lightgbm,TR-040159,San Francisco -> Shreveport,Dry Van,1950.8,12240.81,3845.0294572653447,8395.780542734654
+lightgbm,TR-038772,Houston -> New York,Reefer,1543.2,11377.49,3508.8495814443713,7868.6404185556285
+lightgbm,TR-042646,Boston -> Phoenix,Dry Van,3183.8,13420.59,5963.10866960804,7457.48133039196
+lightgbm,TR-039368,Baton Rouge -> Grand Rapids,Dry Van,1103.7,9250.6,2193.473443483899,7057.126556516101
+lightgbm,TR-042992,Houston -> Hartford,Dry Van,1667.1,10119.16,3159.7608378182154,6959.399162181784
+lightgbm,TR-039480,Syracuse -> Indianapolis,Reefer,829.7,8354.94,1886.5277427387284,6468.412257261272
+lightgbm,TR-039460,Phoenix -> Lexington,Dry Van,2217.9,10528.39,4180.203603841967,6348.186396158032
+lightgbm,TR-040080,Tucson -> Columbia,Flatbed,2046.7,9993.31,4044.40578749065,5948.904212509349
+lightgbm,TR-043102,Fort Wayne -> Albany,Reefer,874.4,7443.31,2035.524670913583,5407.785329086418
+lightgbm,TR-039439,Tucson -> Houston,Dry Van,1292.0,7773.89,3151.5389023919297,4622.351097608071
+lightgbm,TR-042438,Toledo -> Austin,Dry Van,1445.9,7197.15,2873.0050093562054,4324.144990643794
+lightgbm,TR-042453,Fort Wayne -> Hartford,Dry Van,840.2,5949.01,1757.0736039941605,4191.93639600584
+lightgbm,TR-039292,Indianapolis -> Amarillo,Dry Van,1083.3,6295.71,2263.735958598965,4031.974041401035
+xgboost,TR-040097,Baltimore -> Oklahoma City,Reefer,1760.3,20132.37,3950.36572265625,16182.004277343749
+xgboost,TR-040172,Montgomery -> Fresno,Dry Van,2283.4,20361.89,4511.34033203125,15850.54966796875
+xgboost,TR-040323,Montgomery -> El Paso,Dry Van,1639.9,14949.25,3208.387939453125,11740.862060546875
+xgboost,TR-042882,San Antonio -> Detroit,Dry Van,1460.5,13503.63,2956.870361328125,10546.759638671874
+xgboost,TR-042150,Grand Rapids -> Lubbock,Dry Van,1415.5,13026.22,2927.1494140625,10099.0705859375
+xgboost,TR-042736,Jacksonville -> Tucson,Dry Van,1943.0,12797.54,3661.59033203125,9135.94966796875
+xgboost,TR-039363,Tulsa -> Bakersfield,Dry Van,1477.7,11684.7,2949.20458984375,8735.49541015625
+xgboost,TR-040159,San Francisco -> Shreveport,Dry Van,1950.8,12240.81,3948.326904296875,8292.483095703124
+xgboost,TR-038772,Houston -> New York,Reefer,1543.2,11377.49,3418.94140625,7958.54859375
+xgboost,TR-042646,Boston -> Phoenix,Dry Van,3183.8,13420.59,5868.95361328125,7551.63638671875
+xgboost,TR-039368,Baton Rouge -> Grand Rapids,Dry Van,1103.7,9250.6,2098.489013671875,7152.110986328125
+xgboost,TR-042992,Houston -> Hartford,Dry Van,1667.1,10119.16,3122.6591796875,6996.5008203125
+xgboost,TR-039480,Syracuse -> Indianapolis,Reefer,829.7,8354.94,1856.70703125,6498.2329687500005
+xgboost,TR-039460,Phoenix -> Lexington,Dry Van,2217.9,10528.39,4122.0048828125,6406.385117187499
+xgboost,TR-040080,Tucson -> Columbia,Flatbed,2046.7,9993.31,4132.90283203125,5860.4071679687495
+xgboost,TR-043102,Fort Wayne -> Albany,Reefer,874.4,7443.31,1964.399169921875,5478.910830078125
+xgboost,TR-040542,San Francisco -> Atlanta,Dry Van,2316.0,4169.76,9346.849609375,5177.089609375
+xgboost,TR-038975,Indianapolis -> Salt Lake City,Reefer,1578.5,3635.79,8355.4404296875,4719.6504296875
+xgboost,TR-039439,Tucson -> Houston,Dry Van,1292.0,7773.89,3158.052734375,4615.837265625
+xgboost,TR-042453,Fort Wayne -> Hartford,Dry Van,840.2,5949.01,1652.580078125,4296.429921875

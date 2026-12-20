@@ -1,0 +1,101 @@
+model,load_id,lane,equipment,distance,actual_rate,predicted_rate,absolute_error
+historical_lane_median,TR-043540,Milwaukee -> Bakersfield,Dry Van,1893.0,17514.11,3644.8999999999996,13869.210000000001
+historical_lane_median,TR-046214,Columbia -> Tucson,Flatbed,2023.4,17893.17,4089.85,13803.319999999998
+historical_lane_median,TR-047299,Boston -> Bakersfield,Reefer,2979.1,19110.3,5849.045,13261.255
+historical_lane_median,TR-046517,Toledo -> Albuquerque,Reefer,1684.3,14784.38,3122.8199999999997,11661.56
+historical_lane_median,TR-046367,Bakersfield -> Columbia,Dry Van,2251.9,14403.14,4319.05,10084.09
+historical_lane_median,TR-047537,Los Angeles -> Richmond,Dry Van,2782.4,15003.55,5143.895,9859.654999999999
+historical_lane_median,TR-044268,Albany -> Albuquerque,Dry Van,2492.6,14425.42,4636.005,9789.415
+historical_lane_median,TR-043303,Atlanta -> Phoenix,Reefer,2083.1,13894.55,4116.0199999999995,9778.529999999999
+historical_lane_median,TR-043385,Lexington -> Lubbock,Dry Van,1187.0,11696.44,2433.675,9262.765
+historical_lane_median,TR-047587,Corpus Christi -> Las Vegas,Flatbed,1383.3,11596.28,2923.18,8673.1
+historical_lane_median,TR-044345,Lexington -> Albany,Dry Van,1040.0,10566.25,2178.91,8387.34
+historical_lane_median,TR-043887,Shreveport -> Baltimore,Reefer,1348.4,11052.72,3130.89,7921.83
+historical_lane_median,TR-045820,Atlanta -> Baltimore,Dry Van,940.4,9522.01,1905.82,7616.1900000000005
+historical_lane_median,TR-047821,Los Angeles -> Little Rock,Reefer,1722.4,9939.89,3464.605,6475.285
+historical_lane_median,TR-043643,Milwaukee -> Baltimore,Dry Van,985.2,8236.26,2103.16,6133.1
+historical_lane_median,TR-046668,Albuquerque -> Lexington,Dry Van,1643.6,9305.14,3278.97,6026.17
+historical_lane_median,TR-044162,Baton Rouge -> Detroit,Flatbed,1189.2,8425.34,2493.21,5932.13
+historical_lane_median,TR-045286,Providence -> Baton Rouge,Dry Van,1590.7,9208.2,3351.45,5856.750000000001
+historical_lane_median,TR-047662,Phoenix -> Oklahoma City,Dry Van,1261.3,8276.0,2592.78,5683.219999999999
+historical_lane_median,TR-043185,Fort Wayne -> Atlanta,Reefer,548.4,6477.13,1207.98,5269.15
+historical_lane_median,TR-045174,Corpus Christi -> Atlanta,Dry Van,832.1,7004.3,2013.83,4990.47
+historical_lane_median,TR-046614,Little Rock -> Buffalo,Flatbed,1038.6,7151.41,2247.35,4904.0599999999995
+historical_lane_median,TR-047993,Cincinnati -> Mobile,Reefer,457.0,5561.19,1062.905,4498.285
+historical_lane_median,TR-043727,Reno -> Toledo,Dry Van,2117.6,8592.93,4165.97,4426.96
+historical_lane_median,TR-044503,Columbia -> Shreveport,Dry Van,650.2,5511.27,1482.495,4028.7750000000005
+original_lightgbm,TR-043540,Milwaukee -> Bakersfield,Dry Van,1893.0,17514.11,3602.658559312426,13911.451440687575
+original_lightgbm,TR-046214,Columbia -> Tucson,Flatbed,2023.4,17893.17,4175.580768777401,13717.589231222597
+original_lightgbm,TR-047299,Boston -> Bakersfield,Reefer,2979.1,19110.3,5977.762498165537,13132.537501834462
+original_lightgbm,TR-046517,Toledo -> Albuquerque,Reefer,1684.3,14784.38,3527.8562089468833,11256.523791053116
+original_lightgbm,TR-046367,Bakersfield -> Columbia,Dry Van,2251.9,14403.14,4187.207153707593,10215.932846292406
+original_lightgbm,TR-044268,Albany -> Albuquerque,Dry Van,2492.6,14425.42,4290.2816457514355,10135.138354248564
+original_lightgbm,TR-047537,Los Angeles -> Richmond,Dry Van,2782.4,15003.55,5040.227588537739,9963.32241146226
+original_lightgbm,TR-043303,Atlanta -> Phoenix,Reefer,2083.1,13894.55,4515.015242704643,9379.534757295356
+original_lightgbm,TR-043385,Lexington -> Lubbock,Dry Van,1187.0,11696.44,2333.8054745526124,9362.634525447389
+original_lightgbm,TR-047587,Corpus Christi -> Las Vegas,Flatbed,1383.3,11596.28,2886.622043325596,8709.657956674404
+original_lightgbm,TR-044345,Lexington -> Albany,Dry Van,1040.0,10566.25,2111.3219111372205,8454.92808886278
+original_lightgbm,TR-043887,Shreveport -> Baltimore,Reefer,1348.4,11052.72,2935.28544272581,8117.4345572741895
+original_lightgbm,TR-045820,Atlanta -> Baltimore,Dry Van,940.4,9522.01,1950.8537484326264,7571.156251567374
+original_lightgbm,TR-043643,Milwaukee -> Baltimore,Dry Van,985.2,8236.26,2015.3398313745433,6220.920168625456
+original_lightgbm,TR-045286,Providence -> Baton Rouge,Dry Van,1590.7,9208.2,3088.0087319474574,6120.191268052544
+original_lightgbm,TR-046668,Albuquerque -> Lexington,Dry Van,1643.6,9305.14,3233.0250257133594,6072.11497428664
+original_lightgbm,TR-047821,Los Angeles -> Little Rock,Reefer,1722.4,9939.89,3883.7962308387955,6056.093769161203
+original_lightgbm,TR-044162,Baton Rouge -> Detroit,Flatbed,1189.2,8425.34,2611.9962152535236,5813.343784746477
+original_lightgbm,TR-047662,Phoenix -> Oklahoma City,Dry Van,1261.3,8276.0,2690.0922658259724,5585.907734174028
+original_lightgbm,TR-043185,Fort Wayne -> Atlanta,Reefer,548.4,6477.13,1277.5421468559557,5199.587853144045
+original_lightgbm,TR-045174,Corpus Christi -> Atlanta,Dry Van,832.1,7004.3,2115.7582986302614,4888.541701369739
+original_lightgbm,TR-043727,Reno -> Toledo,Dry Van,2117.6,8592.93,3736.6960403906915,4856.233959609309
+original_lightgbm,TR-047993,Cincinnati -> Mobile,Reefer,457.0,5561.19,1153.7459033485504,4407.444096651449
+original_lightgbm,TR-046614,Little Rock -> Buffalo,Flatbed,1038.6,7151.41,2909.761470609314,4241.648529390686
+original_lightgbm,TR-044503,Columbia -> Shreveport,Dry Van,650.2,5511.27,1422.832593305766,4088.4374066942346
+xgboost,TR-043540,Milwaukee -> Bakersfield,Dry Van,1893.0,17514.11,3612.401611328125,13901.708388671876
+xgboost,TR-046214,Columbia -> Tucson,Flatbed,2023.4,17893.17,4249.58447265625,13643.585527343748
+xgboost,TR-047299,Boston -> Bakersfield,Reefer,2979.1,19110.3,5993.81640625,13116.48359375
+xgboost,TR-046517,Toledo -> Albuquerque,Reefer,1684.3,14784.38,2863.638916015625,11920.741083984374
+xgboost,TR-046367,Bakersfield -> Columbia,Dry Van,2251.9,14403.14,4298.17578125,10104.96421875
+xgboost,TR-044268,Albany -> Albuquerque,Dry Van,2492.6,14425.42,4332.37158203125,10093.04841796875
+xgboost,TR-047537,Los Angeles -> Richmond,Dry Van,2782.4,15003.55,4963.75439453125,10039.79560546875
+xgboost,TR-043303,Atlanta -> Phoenix,Reefer,2083.1,13894.55,4447.6103515625,9446.9396484375
+xgboost,TR-043385,Lexington -> Lubbock,Dry Van,1187.0,11696.44,2297.218017578125,9399.221982421876
+xgboost,TR-047587,Corpus Christi -> Las Vegas,Flatbed,1383.3,11596.28,3048.509033203125,8547.770966796876
+xgboost,TR-044345,Lexington -> Albany,Dry Van,1040.0,10566.25,2131.30029296875,8434.94970703125
+xgboost,TR-043887,Shreveport -> Baltimore,Reefer,1348.4,11052.72,3149.467529296875,7903.252470703124
+xgboost,TR-045820,Atlanta -> Baltimore,Dry Van,940.4,9522.01,1921.406494140625,7600.603505859375
+xgboost,TR-043643,Milwaukee -> Baltimore,Dry Van,985.2,8236.26,1928.7364501953125,6307.523549804688
+xgboost,TR-046668,Albuquerque -> Lexington,Dry Van,1643.6,9305.14,3050.535888671875,6254.604111328124
+xgboost,TR-047821,Los Angeles -> Little Rock,Reefer,1722.4,9939.89,3764.21826171875,6175.671738281249
+xgboost,TR-045286,Providence -> Baton Rouge,Dry Van,1590.7,9208.2,3101.861083984375,6106.338916015626
+xgboost,TR-044162,Baton Rouge -> Detroit,Flatbed,1189.2,8425.34,2487.51953125,5937.82046875
+xgboost,TR-047662,Phoenix -> Oklahoma City,Dry Van,1261.3,8276.0,2654.758544921875,5621.241455078125
+xgboost,TR-043185,Fort Wayne -> Atlanta,Reefer,548.4,6477.13,1276.2445068359375,5200.885493164063
+xgboost,TR-043727,Reno -> Toledo,Dry Van,2117.6,8592.93,3777.5791015625,4815.3508984375
+xgboost,TR-045174,Corpus Christi -> Atlanta,Dry Van,832.1,7004.3,2275.470703125,4728.829296875
+xgboost,TR-047993,Cincinnati -> Mobile,Reefer,457.0,5561.19,1176.2935791015625,4384.896420898437
+xgboost,TR-046614,Little Rock -> Buffalo,Flatbed,1038.6,7151.41,3009.47412109375,4141.93587890625
+xgboost,TR-044503,Columbia -> Shreveport,Dry Van,650.2,5511.27,1404.70947265625,4106.56052734375
+pso_lightgbm,TR-043540,Milwaukee -> Bakersfield,Dry Van,1893.0,17514.11,3641.3517678400517,13872.75823215995
+pso_lightgbm,TR-046214,Columbia -> Tucson,Flatbed,2023.4,17893.17,4221.755295075089,13671.41470492491
+pso_lightgbm,TR-047299,Boston -> Bakersfield,Reefer,2979.1,19110.3,5959.32534327609,13150.974656723909
+pso_lightgbm,TR-046517,Toledo -> Albuquerque,Reefer,1684.3,14784.38,3586.3968489937724,11197.983151006227
+pso_lightgbm,TR-046367,Bakersfield -> Columbia,Dry Van,2251.9,14403.14,4270.536450033653,10132.603549966347
+pso_lightgbm,TR-044268,Albany -> Albuquerque,Dry Van,2492.6,14425.42,4374.08655224499,10051.333447755009
+pso_lightgbm,TR-047537,Los Angeles -> Richmond,Dry Van,2782.4,15003.55,5009.628632226022,9993.921367773977
+pso_lightgbm,TR-043303,Atlanta -> Phoenix,Reefer,2083.1,13894.55,4422.45781027222,9472.09218972778
+pso_lightgbm,TR-043385,Lexington -> Lubbock,Dry Van,1187.0,11696.44,2369.6692627292846,9326.770737270715
+pso_lightgbm,TR-047587,Corpus Christi -> Las Vegas,Flatbed,1383.3,11596.28,2915.553543990773,8680.726456009228
+pso_lightgbm,TR-044345,Lexington -> Albany,Dry Van,1040.0,10566.25,2133.776314574413,8432.473685425586
+pso_lightgbm,TR-043887,Shreveport -> Baltimore,Reefer,1348.4,11052.72,2960.892553875199,8091.8274461248
+pso_lightgbm,TR-045820,Atlanta -> Baltimore,Dry Van,940.4,9522.01,1946.7580922396446,7575.251907760356
+pso_lightgbm,TR-043643,Milwaukee -> Baltimore,Dry Van,985.2,8236.26,1990.2363948630775,6246.023605136923
+pso_lightgbm,TR-047821,Los Angeles -> Little Rock,Reefer,1722.4,9939.89,3831.154009777053,6108.735990222946
+pso_lightgbm,TR-045286,Providence -> Baton Rouge,Dry Van,1590.7,9208.2,3119.622848014587,6088.577151985413
+pso_lightgbm,TR-046668,Albuquerque -> Lexington,Dry Van,1643.6,9305.14,3216.9614701910446,6088.178529808954
+pso_lightgbm,TR-044162,Baton Rouge -> Detroit,Flatbed,1189.2,8425.34,2602.1007277777408,5823.239272222259
+pso_lightgbm,TR-047662,Phoenix -> Oklahoma City,Dry Van,1261.3,8276.0,2600.730472693258,5675.269527306742
+pso_lightgbm,TR-043185,Fort Wayne -> Atlanta,Reefer,548.4,6477.13,1290.543352285959,5186.586647714041
+pso_lightgbm,TR-045174,Corpus Christi -> Atlanta,Dry Van,832.1,7004.3,1999.1817746574163,5005.118225342584
+pso_lightgbm,TR-043727,Reno -> Toledo,Dry Van,2117.6,8592.93,3841.999086612528,4750.930913387472
+pso_lightgbm,TR-046614,Little Rock -> Buffalo,Flatbed,1038.6,7151.41,2735.3976867565398,4416.01231324346
+pso_lightgbm,TR-047993,Cincinnati -> Mobile,Reefer,457.0,5561.19,1163.3784187828642,4397.811581217135
+pso_lightgbm,TR-044503,Columbia -> Shreveport,Dry Van,650.2,5511.27,1354.1351330928474,4157.134866907153

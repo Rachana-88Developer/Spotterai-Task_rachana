@@ -1,0 +1,14 @@
+{
+  "best_parameters": {
+    "learning_rate": 0.0482,
+    "num_leaves": 16,
+    "max_depth": 4,
+    "min_child_samples": 36,
+    "reg_lambda": 6.684
+  },
+  "best_inner_fitness_mae_july_august": 144.94110537744422,
+  "best_candidate_rounds_selected_on_june": 143,
+  "unique_candidate_evaluations": 48,
+  "candidate_requests_including_cache_hits": 48,
+  "optimization_seconds": 31.220169799998985
+}

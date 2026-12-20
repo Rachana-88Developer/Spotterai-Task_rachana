@@ -1,0 +1,21 @@
+feature,period,rows,missing,median,mean,group,share,unseen_rows
+distance,September,4670,0.0,954.4,1144.8687366167023,,,
+distance,October,4853,0.0,937.3,1125.9794766124048,,,
+weight,September,4637,33.0,31768.0,31346.65300841061,,,
+weight,October,4821,32.0,31447.0,31017.980501970545,,,
+market_index,September,4639,31.0,0.88781,0.893038579435223,,,
+market_index,October,4811,42.0,0.95818,0.9575017418416131,,,
+quote_signal,September,4670,0.0,2.15975,2.1997849914346896,,,
+quote_signal,October,4853,0.0,1.98584,1.942758493715228,,,
+posted_rate,September,4670,0.0,2057.13,2406.374012847966,,,
+posted_rate,October,4853,0.0,2035.9,2379.051374407583,,,
+equipment_share,September,2615,,,,Dry Van,0.5599571734475375,
+equipment_share,September,1203,,,,Reefer,0.2576017130620985,
+equipment_share,September,852,,,,Flatbed,0.18244111349036402,
+unseen_pickup_share,September,4670,,,,,0.0,0.0
+unseen_delivery_share,September,4670,,,,,0.0,0.0
+equipment_share,October,2745,,,,Dry Van,0.565629507521121,
+equipment_share,October,1190,,,,Reefer,0.24520914898001236,
+equipment_share,October,918,,,,Flatbed,0.18916134349886668,
+unseen_pickup_share,October,4853,,,,,0.0,0.0
+unseen_delivery_share,October,4853,,,,,0.0,0.0

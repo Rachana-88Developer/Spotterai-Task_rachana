@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "training_rows_48000": true,
+    "validation_rows_12000": true,
+    "template_ids_exact_and_aligned": true,
+    "validation_predictions_unique_finite_positive": true,
+    "december_rows_31_and_schema_exact": true,
+    "december_fixed_inputs_preserved": true,
+    "model_and_preprocessing_reload_consistent": true,
+    "features_match_approved_schema": true,
+    "target_and_ids_excluded_from_features": true,
+    "original_assessment_files_unchanged": true,
+    "official_scorer_completed": true
+  },
+  "source_sha256_before_and_after": {
+    "before": {
+      "train-test.csv": "892980fd20bac7ac0ca4ec31d3981fca48d52dec88e4f02642ab955f1efb40fe",
+      "validation.csv": "f6cdc7c367b397b90b319fc7ad30fd0e1893fd6a714816dda54c303b0fe71151",
+      "validation-predictions-template.csv": "79de15adabcf807b8636b9b47ebe964d451fbcb343056c44a2c4b54a219891c6",
+      "december-chart-inputs.csv": "d4a0cba969e315eae3c967268914960547dc6589568e07bf6182551bdc267e6e",
+      "score.py": "8da8b6bf3e39078f34c9998d14dcca4f7aa64ad5ddea1ce4449cd362168d2a28",
+      "readme.md": "dfc6ccd4843ed1c07e9d9ad131e23e755039fbe2f6e644a92677979a08c04028",
+      "freight-rate-ml-assessment-1-.pdf": "dff42fcc5715c5dc52fc5410453f61539a1347f679f9d311f1443dd7c8e292b2"
+    },
+    "after": {
+      "train-test.csv": "892980fd20bac7ac0ca4ec31d3981fca48d52dec88e4f02642ab955f1efb40fe",
+      "validation.csv": "f6cdc7c367b397b90b319fc7ad30fd0e1893fd6a714816dda54c303b0fe71151",
+      "validation-predictions-template.csv": "79de15adabcf807b8636b9b47ebe964d451fbcb343056c44a2c4b54a219891c6",
+      "december-chart-inputs.csv": "d4a0cba969e315eae3c967268914960547dc6589568e07bf6182551bdc267e6e",
+      "score.py": "8da8b6bf3e39078f34c9998d14dcca4f7aa64ad5ddea1ce4449cd362168d2a28",
+      "readme.md": "dfc6ccd4843ed1c07e9d9ad131e23e755039fbe2f6e644a92677979a08c04028",
+      "freight-rate-ml-assessment-1-.pdf": "dff42fcc5715c5dc52fc5410453f61539a1347f679f9d311f1443dd7c8e292b2"
+    }
+  },
+  "scorer_stdout": "Validated 12,000 final predictions.\nValidated 31 fixed December predictions.\nCreated chart: scorer_results\\candidate_december.png\nFinal validation metrics are calculated by Spotter after submission.",
+  "chart": "scorer_results\\candidate_december.png",
+  "final_model": "final_model\\final_pso_lightgbm.txt",
+  "validation_predictions": "validation_predictions.csv",
+  "december_predictions": "december_predictions.csv"
+}
